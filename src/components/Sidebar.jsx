@@ -5,7 +5,7 @@ import { HiOutlineChartPie, HiOutlineUser } from "react-icons/hi2"
 import { IoMenu } from "react-icons/io5"
 import { LuShoppingCart } from "react-icons/lu"
 
-function Sidebar({ onInfoClick, onOrdersClick, onProfileClick, onTestClick, cartItemsCount = 0 }) {
+function Sidebar({ onInfoClick, onOrdersClick, onProfileClick, cartItemsCount = 0 }) {
 
   return (
     <>
@@ -42,7 +42,6 @@ function Sidebar({ onInfoClick, onOrdersClick, onProfileClick, onTestClick, cart
 
         {/* Notifications */}
         <button
-            onClick={onTestClick} 
             className="flex justify-center items-center w-20 h-20 rounded-[10px] text-[#EA7C69] hover:bg-[#EA7C69] hover:text-white transition-colors duration-300">
             <BiBell size={30} />
         </button>

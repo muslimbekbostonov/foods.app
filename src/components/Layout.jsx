@@ -4,14 +4,14 @@ import SidePanel from './SidePanel';
 import ProfilePanel from './ProfilePanel';
 import Orders from './orders';
 import Information from './Information';
-import TestOrders from './testOrder';
+
 
 function Layout({ children }) {
   // Panellar uchun state
   const [profileOpen, setProfileOpen] = useState(false);
   const [ordersOpen, setOrdersOpen] = useState(false);
   const [infoOpen, setInfoOpen] = useState(false);
-  const [TestOpen, setTestOpen] = useState(false);
+
 
 
   // Savat uchun state
@@ -71,7 +71,6 @@ function Layout({ children }) {
     setProfileOpen(false);
     setOrdersOpen(false);
     setInfoOpen(false);
-    setTestOpen(false);
   };
 
   return (
@@ -80,7 +79,6 @@ function Layout({ children }) {
       <Sidebar 
         onTestClick={()=>{
           closeAllPanels();
-          setTestOpen(true);
         }}
         onProfileClick={() => {
           closeAllPanels();
@@ -134,13 +132,7 @@ function Layout({ children }) {
         <Information onClose={() => setInfoOpen(false)} />
       </SidePanel>
 
-      {/* test */}
-      <SidePanel 
-        isOpen={TestOpen} 
-        onClose={() => setTestOpen(false)}
-      >
-        <TestOrders onClose={() => setTestOpen(false)} />
-      </SidePanel>
+     
 
     </div>
   )
